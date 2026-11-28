@@ -1,234 +1,118 @@
-# 👋 Hello, I'm Lesego Radebe
+# Hey, I'm Lesego Radebe
 
-<div align="center">
+**Business & Data Analyst · Data Engineer · Power Platform & AI Developer**
+Johannesburg, South Africa
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=B3ADAD&center=true&vCenter=true&width=600&lines=Data+Scientist+%7C+Analyst;Building+Insights+from+Raw+Data;Python+%7C+SQL+%7C+Power+BI;Machine+Learning+Enthusiast)](https://git.io/typing-svg)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C8491A?style=for-the-badge)](https://personal-portfolio-website-seven-ecru.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lesego-radebe-a60b95204/)
 [![Email](https://img.shields.io/badge/Email-rlesego6%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rlesego6@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lesego1005)
-[![Location](https://img.shields.io/badge/📍-Johannesburg,_South_Africa-success?style=for-the-badge)](https://maps.google.com/?q=Johannesburg)
-
-</div>
+[![So Exposed](https://img.shields.io/badge/So_Exposed-Photo_%26_Video-1B1A17?style=for-the-badge)](https://soexposed.co.za)
 
 ---
 
-## About Me
+I work the whole delivery chain. I gather the requirements, model the process, engineer the data, build the reports and ship the app. Most days I'm the person in the room who can talk to the business and the developers in the same meeting.
 
-I'm a **data scientist** and **analyst** who thrives on transforming messy, complex datasets into clear, strategic insights that drive business decisions. My approach combines rigorous statistical analysis with creative problem-solving to uncover patterns that others miss.
+Right now I'm a **Business and Data Analyst at Brilliware**, delivering client work in Power BI and Microsoft Fabric, Power Apps, Power Pages and Dataverse, SQL Server data migration, WordPress and Dynamics 365. I'm often the Product Owner on the workstream too.
 
-**Portfolio Link**: https://personal-portfolio-website-seven-ecru.vercel.app/
+After hours I build AI tools and run **So Exposed**, my photography and videography studio.
 
-```python
-class DataScientist:
-    def __init__(self, name="Lesego"):
-        self.name = name
-        self.role = "Data Scientist & Analyst"
-        self.location = "Johannesburg, ZA"
-        self.passion = "Extracting signal from noise"
-    
-    def current_focus(self):
-        return {
-            "analysing": ["Customer behavior patterns", "Time-series forecasting", "A/B testing"],
-            "building": ["Predictive models", "Interactive dashboards", "ETL pipelines"],
-            "learning": ["Advanced statistics", "Deep learning", "MLOps"]
-        }
-    
-    def approach(self):
-        return "Ask better questions → Find the data → Extract insights → Drive decisions"
-```
+### What I'm doing lately
 
-**Current Mission:** Building automated data pipelines and machine learning models that turn business questions into quantifiable answers.
+- Migrating a large asset register for the **Gauteng Department of Health** into eFacility (SQL Server, SSMS, Fabric)
+- Embedding **Power BI on Microsoft Fabric** inside client portals, with dynamic row-level security
+- Building **Power Platform** solutions on Dataverse, including a fleet management demo for Microsoft
+- Tinkering with **RAG pipelines** that cite their sources and refuse to guess
+- Writing **DCTLs for DaVinci Resolve**, because colour science is data too
 
 ---
 
-## Technical Arsenal
+## Toolkit
 
-### Programming & Data Manipulation
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-### Data Visualisation & BI
+**Data & BI**
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat-square&logo=microsoft&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
 
-### Machine Learning & Statistics
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Stats](https://img.shields.io/badge/Statistics-8A2BE2?style=flat-square&logo=scipy&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+**Data Engineering**
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL_%2F_ELT-555555?style=flat-square)
+![SCD Type 2](https://img.shields.io/badge/SCD_Type_2-555555?style=flat-square)
 
-**Core Techniques:** Regression Analysis • Classification • Clustering (K-Means) • Random Forest • Time Series • Hypothesis Testing • Feature Engineering
-
-### Cloud & Data Engineering
-![AWS](https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL_Pipelines-4285F4?style=flat-square&logo=databricks&logoColor=white)
-
-### Development & Collaboration
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-### Automation & AI Tools
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
+**Power Platform & Enterprise**
 ![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=flat-square&logo=powerapps&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Power Pages](https://img.shields.io/badge/Power_Pages-3D1D6E?style=flat-square&logo=microsoft&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
+![Dataverse](https://img.shields.io/badge/Dataverse-088142?style=flat-square&logo=microsoft&logoColor=white)
+![Dynamics 365](https://img.shields.io/badge/Dynamics_365-002050?style=flat-square&logo=dynamics365&logoColor=white)
+
+**AI & ML**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Development & Design**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Ways of working:** requirements gathering · BPMN As-Is / To-Be · user stories & acceptance criteria · UAT · Scrum · Azure DevOps · Jira
 
 ---
 
-## Impact & Achievements
+## Selected work
 
-<table>
-<tr>
-<td width="50%">
+| Project | What it is | Stack |
+|---|---|---|
+| **Enterprise AI Chatbot (RAG)** | Answers only from uploaded company docs, cites sources, declines when it doesn't know. FastAPI backend, Streamlit UI, KPI dashboard on adoption and answer quality. | Python · FastAPI · LangChain · OpenAI · Pinecone · Docker |
+| **[Eco-Commerce Pipeline & Warehouse](https://github.com/lesego1005/eco_commerce_warehouse)** | Retail ETL for 500+ daily records with SCD Type 2 history, SLA monitoring and ML outlier detection on Kafka streams. | Airflow · Kafka · PostgreSQL · Scikit-learn |
+| **[Northwind Traders Analytics](https://github.com/lesego1005/northwind_traders_analytics)** | Sales KPIs, Pareto analysis and customer metrics in pure SQL. | SQL · CTEs · Window functions |
+| **[Music Store Analytics (Chinook)](https://github.com/lesego1005/Music-store-analytics-SQL-project)** | Revenue, genre demand and customer LTV, packaged as reproducible notebooks. | SQL · JupySQL |
+| **Load Shedding Impact Dashboard** | What load shedding actually costs small business sales, with ROI-style comparisons. | Power BI · DAX · Power Query |
+| **So Exposed Website** | Studio site and logo system, designed and built from scratch. [soexposed.co.za](https://soexposed.co.za) | JavaScript · HTML · CSS · Vercel |
+| **Balance DCTL** | False-colour exposure and balance checker for DaVinci Resolve. | DCTL · Colour science |
 
-### Analysis & Insights
-- **20% faster reporting** through Power BI automation
-- **90% query resolution rate** via data-driven troubleshooting
-- **25% error reduction** in data entry processes
-- **Pattern discovery** in customer behavior analytics
-
-</td>
-<td width="50%">
-
-### Automation & Engineering
-- **60% reduction** in manual data entry via Power Apps
-- **40% faster responses** with AI chatbot development
-- **Real-time dashboards** with Streamlit deployment
-- **End-to-end ETL pipelines** to Azure Blob Storage
-
-</td>
-</tr>
-</table>
-
----
-
-## Featured Data Science Projects
-
-### [NYC Airbnb Data Analysis](https://github.com/lesego1005/NYC-Airbnb-Analysis)
-> **Python | Pandas | Matplotlib | Seaborn**  
-> Uncovered pricing trends, occupancy patterns, and geographic insights from Airbnb data. Clean code, clear insights, compelling visualisations.
-
-**Highlights:** Seasonal demand analysis • Revenue drivers • Host activity patterns
-
----
-
-### [Music Store Analytics](https://github.com/lesego1005/Music-store-analytics-SQL-project)
-> **SQL | Jupysql | Data Analysis**  
-> Explored music store data with complex joins, window functions, and KPI calculations. Portable, reproducible, and well-documented.
-
-**Skills Showcased:** Schema exploration • Window functions • Business insights
-
----
-
-### [Northwind Traders Analytics](https://github.com/lesego1005/northwind_traders_analytics)
-> **SQL | Business Intelligence**  
-> Sales KPIs, Pareto analysis, employee performance metrics. Fixed tricky table joins and delivered schema-aware analysis with troubleshooting notes.
-
-**Focus Areas:** Revenue analysis • Top performers • Customer metrics
+**Client work at Brilliware** (private, happy to talk through it): GDoH asset management migration into eFacility, Power BI Fabric embedded analytics with RLS, a fleet management solution for Microsoft, an IT ticketing system and an IT asset management app on Power Platform.
 
 ---
 
 ## Certifications
 
-**Professional Certifications:**
-```
-IBM         → Databases and SQL for Data Science with Python (Nov 2025)
-Microsoft   → Power Platform Fundamentals (Nov 2025)
-Atlassian   → Agile with Jira (Nov 2025)
-Google      → Introduction to Generative AI (Oct 2025)
-Atlassian   → Version Control with Git (Oct 2025)
-```
+| | Issuer | Year |
+|---|---|---|
+| IBM Data Engineering Professional Certificate (16 courses) | IBM / Coursera | 2025 to 2026 |
+| Microsoft Power Platform Fundamentals | Microsoft / Coursera | 2025 |
+| Advanced Data Modeling | Meta / Coursera | 2026 |
+| Python for Data Science, AI & Development | IBM / Coursera | 2026 |
+| Python for Data Visualisation: Matplotlib & Seaborn | Coursera | 2026 |
+| Data Science Certification | ExploreAI & ALX | 2024 |
 
-**Intensive Training:**
-- **ExploreAI & ALX Data Science Program** (16 months | May 2023 - Aug 2024)
-  - Python, SQL, Machine Learning, Cloud Computing (AWS)
-  - Statistical Analysis, Data Visualisation, Model Deployment
-  - Agile Methodology, Professional Communication
+**Education:** BSc Medical Sciences (80+ credits), University of Pretoria
 
 ---
 
-## Current Learning Path
+## How I work
 
-```mermaid
-graph LR
-    A[Now] --> B[Deep Learning]
-    A --> C[Advanced Statistics]
-    A --> D[MLOps & Deployment]
-    B --> E[Neural Networks]
-    C --> F[Bayesian Methods]
-    D --> G[Model Monitoring]
-```
-
-**Currently Exploring:**
-- Advanced ML algorithms and ensemble methods
-- Causal inference and experimental design
-- Cloud-native data architectures (AWS/Azure)
-- GenAI integration in analytical workflows
-- Real-time data streaming and processing
+1. **Understand the problem before touching the data.** Half of bad dashboards are good answers to the wrong question.
+2. **Write it down.** Specs, acceptance criteria, lineage. If it's not documented, it didn't happen.
+3. **Validate everything.** Migrated data gets reconciled, not assumed.
+4. **Ship, then improve.** A working app in someone's hands beats a perfect one in a backlog.
 
 ---
 
-## Data Science Philosophy
+Open to good conversations about data, Power Platform, migrations and the SA tech scene. Easiest way to reach me is [email](mailto:rlesego6@gmail.com) or [LinkedIn](https://www.linkedin.com/in/lesego-radebe-a60b95204/).
 
-> **"Data tells a story, but only if you know which questions to ask."**
-
-### My Analytical Framework:
-
-1. **Question First** → Define the business problem before touching data
-2. **Explore Deeply** → Let the data reveal patterns you didn't expect
-3. **Visualise Clearly** → Complex analysis means nothing without clear communication
-4. **Test Rigorously** → Statistical significance over gut feelings
-5. **Deploy Practically** → Models in production > models in notebooks
-6. **Iterate Constantly** → The best analysis is the one that improves over time
-
-### I Value:
-
-**Reproducibility** → Version-controlled, documented, replicable analysis  
-**Simplicity** → Occam's Razor applies to models too  
-**Impact** → Insights that change decisions, not just dashboards that look pretty  
-**Ethics** → Responsible AI, bias detection, transparent methodologies  
-
----
-
-## Let's Collaborate!
-
-I'm always interested in:
-- **Data analysis projects** with real-world impact
-- **Machine learning challenges** that push boundaries
-- **Open-source contributions** in data science tools
-- **Knowledge sharing** through blogs, talks, or mentorship
-
-**Reach out if you want to:**
-- Discuss data science methodologies and best practices
-- Collaborate on analytical projects or research
-- Explore opportunities in data science and analytics
-- Share insights about the South African tech ecosystem
-
----
-
-<div align="center">
-
-### Contact Information
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lesego-radebe-a60b95204/)
-[![Email](https://img.shields.io/badge/Email-Drop_a_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rlesego6@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-View_Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lesego1005)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=lesego1005&color=blueviolet&style=for-the-badge&label=Profile+Views)
-
-### ⭐ If my work resonates with you, star a repository!
-
-*"In God we trust. All others must bring data." - W. Edwards Deming* 
-
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=lesego1005&color=C8491A&style=flat-square&label=profile+views)
